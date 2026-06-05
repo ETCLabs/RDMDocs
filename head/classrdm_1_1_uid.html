@@ -244,7 +244,7 @@ constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="
 constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrdm_1_1_uid.html#a798f537a05ad86e66684f90ba57aca3d">device_id</a> () const noexcept</td></tr>
 <tr class="memdesc:a798f537a05ad86e66684f90ba57aca3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Device ID portion of this UID. <br /></td></tr>
 <tr class="separator:a798f537a05ad86e66684f90ba57aca3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a19c380b03cea21d7ac7325136a131ff0"><td class="memItemLeft" align="right" valign="top"><a class="elRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a> () const</td></tr>
+<tr class="memitem:a19c380b03cea21d7ac7325136a131ff0"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a> () const</td></tr>
 <tr class="memdesc:a19c380b03cea21d7ac7325136a131ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a UID to a string representation.  <a href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">More...</a><br /></td></tr>
 <tr class="separator:a19c380b03cea21d7ac7325136a131ff0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d02bb05c3ab899ab6752bbab4e3dbcf"><td class="memItemLeft" align="right" valign="top"><a id="a6d02bb05c3ab899ab6752bbab4e3dbcf"></a>
@@ -294,7 +294,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a6010a34929ae98e614ca8674a2518a1a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classrdm_1_1_uid.html">Uid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">FromString</a> (const <a class="elRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a> &amp;uid_str) noexcept</td></tr>
+<tr class="memitem:a6010a34929ae98e614ca8674a2518a1a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classrdm_1_1_uid.html">Uid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">FromString</a> (const std::string &amp;uid_str) noexcept</td></tr>
 <tr class="memdesc:a6010a34929ae98e614ca8674a2518a1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a UID from a string representation.  <a href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">More...</a><br /></td></tr>
 <tr class="separator:a6010a34929ae98e614ca8674a2518a1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acf400276f6cf5ac53240095207205f82"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classrdm_1_1_uid.html">Uid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrdm_1_1_uid.html#acf400276f6cf5ac53240095207205f82">FromString</a> (const char *uid_str) noexcept</td></tr>
@@ -351,13 +351,10 @@ static <a class="el" href="classrdm_1_1_uid.html">Uid</a>&#160;</td><td class="m
 <div class="ttc" id="aclassrdm_1_1_uid_html_ac7c155552fc201651f6dd2161321143c"><div class="ttname"><a href="classrdm_1_1_uid.html#ac7c155552fc201651f6dd2161321143c">rdm::Uid::DeviceBroadcast</a></div><div class="ttdeci">static Uid DeviceBroadcast() noexcept</div><div class="ttdoc">Create a UID representing RPT_ALL_DEVICES as defined in ANSI E1.33.</div><div class="ttdef"><b>Definition:</b> uid.h:287</div></div>
 <div class="ttc" id="aclassrdm_1_1_uid_html_acfa1e52908435eb6a8687580f0a0b9f8"><div class="ttname"><a href="classrdm_1_1_uid.html#acfa1e52908435eb6a8687580f0a0b9f8">rdm::Uid::Broadcast</a></div><div class="ttdeci">static Uid Broadcast() noexcept</div><div class="ttdoc">Create a UID representing BROADCAST_ALL_DEVICES_ID as defined in ANSI E1.20.</div><div class="ttdef"><b>Definition:</b> uid.h:275</div></div>
 </div><!-- fragment --><p>There are also inspectors to check whether a UID is any of the above special types.</p>
-<p>Use <a class="el" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0" title="Convert a UID to a string representation.">ToString()</a> to get a string representation: </p><div class="fragment"><div class="line"><a class="codeRef" href="https://en.cppreference.com/w/cpp/io/basic_ostream.html">std::cout</a> &lt;&lt; <span class="stringliteral">&quot;Discovered responder &quot;</span> &lt;&lt; uid.<a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a>() &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<p>Use <a class="el" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0" title="Convert a UID to a string representation.">ToString()</a> to get a string representation: </p><div class="fragment"><div class="line">std::cout &lt;&lt; <span class="stringliteral">&quot;Discovered responder &quot;</span> &lt;&lt; uid.<a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a>() &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
 <div class="line"><span class="comment">// Or...</span></div>
-<div class="line"><a class="codeRef" href="https://en.cppreference.com/w/cpp/io/c/fprintf.html">printf</a>(<span class="stringliteral">&quot;Discovered responder %s\n&quot;</span>, uid.<a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a>().<a class="codeRef" href="https://en.cppreference.com/w/cpp/string/basic_string/c_str.html">c_str</a>());</div>
-<div class="ttc" id="abasic_ostream_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/io/basic_ostream.html">std::cout</a></div></div>
-<div class="ttc" id="ac_str_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/string/basic_string/c_str.html">std::string::c_str</a></div><div class="ttdeci">T c_str(T... args)</div></div>
+<div class="line">printf(<span class="stringliteral">&quot;Discovered responder %s\n&quot;</span>, uid.<a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a>().c_str());</div>
 <div class="ttc" id="aclassrdm_1_1_uid_html_a19c380b03cea21d7ac7325136a131ff0"><div class="ttname"><a href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">rdm::Uid::ToString</a></div><div class="ttdeci">std::string ToString() const</div><div class="ttdoc">Convert a UID to a string representation.</div><div class="ttdef"><b>Definition:</b> uid.h:168</div></div>
-<div class="ttc" id="afprintf_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/io/c/fprintf.html">std::printf</a></div><div class="ttdeci">T printf(T... args)</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="acf400276f6cf5ac53240095207205f82"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acf400276f6cf5ac53240095207205f82">&#9670;&nbsp;</a></span>FromString() <span class="overload">[1/2]</span></h2>
@@ -400,7 +397,7 @@ static <a class="el" href="classrdm_1_1_uid.html">Uid</a>&#160;</td><td class="m
         <tr>
           <td class="memname"><a class="el" href="classrdm_1_1_uid.html">Uid</a> FromString </td>
           <td>(</td>
-          <td class="paramtype">const <a class="elRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a> &amp;&#160;</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
           <td class="paramname"><em>uid_str</em></td><td>)</td>
           <td></td>
         </tr>
@@ -579,7 +576,7 @@ static <a class="el" href="classrdm_1_1_uid.html">Uid</a>&#160;</td><td class="m
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="elRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a> ToString </td>
+          <td class="memname">std::string ToString </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>

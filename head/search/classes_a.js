@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['kilo_2733',['kilo',['https://en.cppreference.com/w/cpp/numeric/ratio/ratio.html',1,'std']]],
-  ['knuth_5fb_2734',['knuth_b',['https://en.cppreference.com/w/cpp/numeric/random/shuffle_order_engine.html',1,'std']]]
+  ['semaphore_1043',['Semaphore',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_semaphore.html',1,'etcpal']]],
+  ['signal_1044',['Signal',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_signal.html',1,'etcpal']]],
+  ['sockaddr_1045',['SockAddr',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_sock_addr.html',1,'etcpal']]],
+  ['staticqueue_1046',['StaticQueue',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_static_queue.html',1,'etcpal']]]
 ];

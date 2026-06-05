@@ -248,7 +248,7 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;  ETCPAL_CONSTEXPR_14 <a class="code" href="struct_rdm_uid.html">RdmUid</a>&amp; <a class="code" href="classrdm_1_1_uid.html#ac2013ef417deb531e6d9427f5edc2e6d">get</a>() noexcept;</div>
 <div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;  constexpr uint16_t          <a class="code" href="classrdm_1_1_uid.html#ad82230ded92e64886e7a5b2ca8f11fca">manufacturer_id</a>() const noexcept;</div>
 <div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;  constexpr uint32_t          <a class="code" href="classrdm_1_1_uid.html#a798f537a05ad86e66684f90ba57aca3d">device_id</a>() const noexcept;</div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;  <a class="codeRef" href="https://en.cppreference.com/w/namespacestd.html">std</a>::<span class="keywordtype">string</span>                 <a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a>() const;</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;  std::<span class="keywordtype">string</span>                 <a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">ToString</a>() const;</div>
 <div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160; </div>
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;  constexpr <span class="keywordtype">bool</span>     <a class="code" href="classrdm_1_1_uid.html#a6d02bb05c3ab899ab6752bbab4e3dbcf">IsValid</a>() const noexcept;</div>
 <div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;  <span class="keywordtype">bool</span>               <a class="code" href="classrdm_1_1_uid.html#ac796dce1a5bc8b5390b9d38a030a53f8">IsBroadcast</a>() const noexcept;</div>
@@ -265,7 +265,7 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classrdm_1_1_uid.html#ad3d0b62ea5b7718b0f0b398526d688b2">SetManufacturerId</a>(uint16_t manu_val) noexcept;</div>
 <div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classrdm_1_1_uid.html#a14e720c918cbee08c3246eafa443eb57">SetDeviceId</a>(uint32_t id_val) noexcept;</div>
 <div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; </div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;  static <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">FromString</a>(const <a class="codeRef" href="https://en.cppreference.com/w/namespacestd.html">std</a>::<span class="keywordtype">string</span>&amp; uid_str) noexcept;</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;  static <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">FromString</a>(const std::<span class="keywordtype">string</span>&amp; uid_str) noexcept;</div>
 <div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;  static <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">FromString</a>(const <span class="keywordtype">char</span>* uid_str) noexcept;</div>
 <div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;  static <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#acfa1e52908435eb6a8687580f0a0b9f8">Broadcast</a>() noexcept;</div>
 <div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;  static <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#aa58c75a03749f4c8f00f32b2f5015d21">ControllerBroadcast</a>() noexcept;</div>
@@ -312,13 +312,13 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;  <span class="keywordflow">return</span> <a class="code" href="group__uid.html#gaa014f2b3e799431e08b951b3edb794f8">RDM_GET_DEVICE_ID</a>(&amp;uid_);</div>
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;}</div>
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160; </div>
-<div class="line"><a name="l00168"></a><span class="lineno"><a class="line" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">  168</a></span>&#160;<span class="keyword">inline</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a> <a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">Uid::ToString</a>()<span class="keyword"> const</span></div>
+<div class="line"><a name="l00168"></a><span class="lineno"><a class="line" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">  168</a></span>&#160;<span class="keyword">inline</span> std::string <a class="code" href="classrdm_1_1_uid.html#a19c380b03cea21d7ac7325136a131ff0">Uid::ToString</a>()<span class="keyword"> const</span></div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;<span class="keyword"></span>{</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;  <span class="keywordtype">char</span> str_buf[<a class="code" href="group__uid.html#gaca68c70b4aca047a5b8ff73e9d73b492">RDM_UID_STRING_BYTES</a>];</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;  <span class="keywordflow">if</span> (<a class="code" href="group__uid.html#ga90190789ec0a4c7262c47e2d7a1fdf43">rdm_uid_to_string</a>(&amp;uid_, str_buf))</div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    <span class="keywordflow">return</span> str_buf;</div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;  <span class="keywordflow">else</span></div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;    <span class="keywordflow">return</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a>();</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;    <span class="keywordflow">return</span> std::string();</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;}</div>
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160; </div>
 <div class="line"><a name="l00178"></a><span class="lineno"><a class="line" href="classrdm_1_1_uid.html#a6d02bb05c3ab899ab6752bbab4e3dbcf">  178</a></span>&#160;constexpr <span class="keywordtype">bool</span> <a class="code" href="classrdm_1_1_uid.html#a6d02bb05c3ab899ab6752bbab4e3dbcf">Uid::IsValid</a>() const noexcept</div>
@@ -382,7 +382,7 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;  uid_.id = id_val;</div>
 <div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;}</div>
 <div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
-<div class="line"><a name="l00258"></a><span class="lineno"><a class="line" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">  258</a></span>&#160;<span class="keyword">inline</span> <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">Uid::FromString</a>(<span class="keyword">const</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a>&amp; uid_str) noexcept</div>
+<div class="line"><a name="l00258"></a><span class="lineno"><a class="line" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">  258</a></span>&#160;<span class="keyword">inline</span> <a class="code" href="classrdm_1_1_uid.html">Uid</a> <a class="code" href="classrdm_1_1_uid.html#a6010a34929ae98e614ca8674a2518a1a">Uid::FromString</a>(<span class="keyword">const</span> std::string&amp; uid_str) noexcept</div>
 <div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;{</div>
 <div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;  <span class="keywordflow">return</span> FromString(uid_str.c_str());</div>
 <div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;}</div>
@@ -449,7 +449,7 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;  <span class="keywordflow">return</span> uid.get() == c_uid;</div>
 <div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;}</div>
 <div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160; </div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;constexpr <span class="keywordtype">bool</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/utility/rel_ops/operator_cmp.html">operator!=</a>(<span class="keyword">const</span> Uid&amp; uid, <span class="keyword">const</span> <a class="code" href="struct_rdm_uid.html">RdmUid</a>&amp; c_uid) noexcept</div>
+<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;constexpr <span class="keywordtype">bool</span> operator!=(<span class="keyword">const</span> Uid&amp; uid, <span class="keyword">const</span> <a class="code" href="struct_rdm_uid.html">RdmUid</a>&amp; c_uid) noexcept</div>
 <div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;{</div>
 <div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;  <span class="keywordflow">return</span> !(uid == c_uid);</div>
 <div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;}</div>
@@ -461,7 +461,7 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;  <span class="keywordflow">return</span> a.get() == b.get();</div>
 <div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;}</div>
 <div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160; </div>
-<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;constexpr <span class="keywordtype">bool</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/utility/rel_ops/operator_cmp.html">operator!=</a>(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
+<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;constexpr <span class="keywordtype">bool</span> operator!=(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
 <div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;{</div>
 <div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;  <span class="keywordflow">return</span> !(a == b);</div>
 <div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;}</div>
@@ -471,17 +471,17 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;  <span class="keywordflow">return</span> a.get() &lt; b.get();</div>
 <div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;}</div>
 <div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160; </div>
-<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;constexpr <span class="keywordtype">bool</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/utility/rel_ops/operator_cmp.html">operator&gt;</a>(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;constexpr <span class="keywordtype">bool</span> operator&gt;(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
 <div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;{</div>
 <div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;  <span class="keywordflow">return</span> b &lt; a;</div>
 <div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;}</div>
 <div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160; </div>
-<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;constexpr <span class="keywordtype">bool</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/utility/rel_ops/operator_cmp.html">operator&lt;=</a>(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;constexpr <span class="keywordtype">bool</span> operator&lt;=(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
 <div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;{</div>
 <div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;  <span class="keywordflow">return</span> !(b &lt; a);</div>
 <div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;}</div>
 <div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160; </div>
-<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;constexpr <span class="keywordtype">bool</span> <a class="codeRef" href="https://en.cppreference.com/w/cpp/utility/rel_ops/operator_cmp.html">operator&gt;=</a>(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
+<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;constexpr <span class="keywordtype">bool</span> operator&gt;=(<span class="keyword">const</span> Uid&amp; a, <span class="keyword">const</span> Uid&amp; b) noexcept</div>
 <div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;{</div>
 <div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;  <span class="keywordflow">return</span> !(a &lt; b);</div>
 <div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;}</div>
@@ -494,16 +494,16 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;<span class="comment">// unordered_map and unordered_set) without a user needing to create a hash specialization.</span></div>
 <div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;<span class="comment">//</span></div>
 <div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;<span class="comment">// The std::hash specialization uses an efficient combination of hashes of the underlying data.</span></div>
-<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;<span class="keyword">namespace </span><a class="codeRef" href="https://en.cppreference.com/w/namespacestd.html">std</a></div>
+<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;<span class="keyword">namespace </span>std</div>
 <div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;{</div>
 <div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;<span class="keyword">template</span> &lt;&gt;</div>
 <div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;<span class="keyword">struct </span>hash&lt;::<a class="code" href="classrdm_1_1_uid.html">rdm::Uid</a>&gt;</div>
 <div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;{</div>
-<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;  <a class="codeRef" href="https://en.cppreference.com/w/cpp/types/size_t.html">std::size_t</a> <a class="codeRef" href="https://en.cppreference.com/w/cpp/utility/hash/operator().html">operator()</a>(const ::rdm::Uid&amp; uid) <span class="keyword">const</span> noexcept</div>
+<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;  std::size_t operator()(const ::rdm::Uid&amp; uid) <span class="keyword">const</span> noexcept</div>
 <div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;  {</div>
 <div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;    <span class="comment">// Use .get() for manu &amp; id so the static bit isn&#39;t filtered out.</span></div>
 <div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;<span class="preprocessor">#if SIZE_MAX &gt;= 0xFFFFFFFFFFFF  </span><span class="comment">// Can the hash hold all 48 bits of the UID?</span></div>
-<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;    <span class="keywordflow">return</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(uid.get().manu) &lt;&lt; 32) | uid.get().id;</div>
+<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;    <span class="keywordflow">return</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(uid.get().manu) &lt;&lt; 32) | uid.<a class="code" href="classrdm_1_1_uid.html#ac2013ef417deb531e6d9427f5edc2e6d">get</a>().<a class="code" href="struct_rdm_uid.html#abaabdc509cdaba7df9f56c6c76f3ae19">id</a>;</div>
 <div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;<span class="preprocessor">#else</span></div>
 <div class="line"><a name="l00398"></a><span class="lineno">  398</span>&#160;    <span class="keywordtype">size_t</span> seed = 0u;</div>
 <div class="line"><a name="l00399"></a><span class="lineno">  399</span>&#160;    <a class="codeRef" href="https://etclabs.github.io/EtcPalDocs/head/group__etcpal__cpp__hash.html#ga1690e689f7f630e30404209962a59158">::etcpal::HashCombine</a>(seed, uid.get().manu);</div>
@@ -517,7 +517,6 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160; </div>
 <div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160; </div>
 <div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;<span class="preprocessor">#endif  </span><span class="comment">// RDM_CPP_UID_H_</span></div>
-<div class="ttc" id="abasic_string_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/string/basic_string.html">std::string</a></div></div>
 <div class="ttc" id="aclassrdm_1_1_uid_html"><div class="ttname"><a href="classrdm_1_1_uid.html">rdm::Uid</a></div><div class="ttdoc">A C++ wrapper class for the RDM UID type.</div><div class="ttdef"><b>Definition:</b> uid.h:82</div></div>
 <div class="ttc" id="aclassrdm_1_1_uid_html_a0e287069583793b672ce63b9c9748c6f"><div class="ttname"><a href="classrdm_1_1_uid.html#a0e287069583793b672ce63b9c9748c6f">rdm::Uid::IsDeviceManufacturerBroadcast</a></div><div class="ttdeci">bool IsDeviceManufacturerBroadcast() const noexcept</div><div class="ttdoc">Determine whether a UID is one of the E1.33 values defined by RPT_ALL_MID_DEVICES.</div><div class="ttdef"><b>Definition:</b> uid.h:203</div></div>
 <div class="ttc" id="aclassrdm_1_1_uid_html_a13cfa5164be242ab23c7b7ce483cff6e"><div class="ttname"><a href="classrdm_1_1_uid.html#a13cfa5164be242ab23c7b7ce483cff6e">rdm::Uid::BroadcastManufacturerIdMatches</a></div><div class="ttdeci">constexpr bool BroadcastManufacturerIdMatches(uint16_t manu_val) const noexcept</div><div class="ttdoc">Determine whether an RDMnet Device Manufacturer Broadcast UID matches a specific ESTA Manufacturer ID...</div><div class="ttdef"><b>Definition:</b> uid.h:210</div></div>
@@ -566,11 +565,8 @@ $(document).ready(function(){initNavTree('cpp_2uid_8h_source.html',''); initResi
 <div class="ttc" id="agroup__uid_html_gae4c4bb5385d1982c9b8ed05323a25b2b"><div class="ttname"><a href="group__uid.html#gae4c4bb5385d1982c9b8ed05323a25b2b">rdm_string_to_uid</a></div><div class="ttdeci">bool rdm_string_to_uid(const char *str, RdmUid *uid)</div><div class="ttdoc">Create a UID from a string representation.</div><div class="ttdef"><b>Definition:</b> uid.c:100</div></div>
 <div class="ttc" id="agroup__uid_html_gae90bca840cb37b2833f202983f01aa4d"><div class="ttname"><a href="group__uid.html#gae90bca840cb37b2833f202983f01aa4d">kRdmBroadcastUid</a></div><div class="ttdeci">const RdmUid kRdmBroadcastUid</div><div class="ttdef"><b>Definition:</b> uid.c:27</div></div>
 <div class="ttc" id="agroup__uid_html_gaeaca39dc0f8d229d9966652e53be634f"><div class="ttname"><a href="group__uid.html#gaeaca39dc0f8d229d9966652e53be634f">RDMNET_DEVICE_BROADCAST_MANU_MATCHES</a></div><div class="ttdeci">#define RDMNET_DEVICE_BROADCAST_MANU_MATCHES(uidptr, manu_val)</div><div class="ttdoc">Determine whether an RDMnet Device Manufacturer Broadcast UID matches a specific ESTA Manufacturer ID...</div><div class="ttdef"><b>Definition:</b> uid.h:174</div></div>
-<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="https://en.cppreference.com/w/namespacestd.html">std</a></div></div>
-<div class="ttc" id="aoperator()_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/utility/hash/operator().html">std::hash::operator()</a></div><div class="ttdeci">T operator()(T... args)</div></div>
-<div class="ttc" id="aoperator_cmp_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/utility/rel_ops/operator_cmp.html">std::rel_ops::operator!=</a></div><div class="ttdeci">T operator!=(T... args)</div></div>
-<div class="ttc" id="asize_t_html"><div class="ttname"><a href="https://en.cppreference.com/w/cpp/types/size_t.html">std::size_t</a></div></div>
 <div class="ttc" id="astruct_rdm_uid_html"><div class="ttname"><a href="struct_rdm_uid.html">RdmUid</a></div><div class="ttdef"><b>Definition:</b> uid.h:65</div></div>
+<div class="ttc" id="astruct_rdm_uid_html_abaabdc509cdaba7df9f56c6c76f3ae19"><div class="ttname"><a href="struct_rdm_uid.html#abaabdc509cdaba7df9f56c6c76f3ae19">RdmUid::id</a></div><div class="ttdeci">uint32_t id</div><div class="ttdef"><b>Definition:</b> uid.h:67</div></div>
 <div class="ttc" id="auid_8h_html"><div class="ttname"><a href="uid_8h.html">uid.h</a></div><div class="ttdoc">A type and helper functions for the Unique ID (UID) used in the RDM family of protocols.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
