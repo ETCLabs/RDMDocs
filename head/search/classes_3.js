@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['inthandlemanager_1024',['IntHandleManager',['https://etclabs.github.io/EtcPalDocs/head/struct_int_handle_manager.html',1,'']]],
-  ['ipaddr_1025',['IpAddr',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_ip_addr.html',1,'etcpal']]]
+  ['deferlocktag_1029',['DeferLockTag',['https://etclabs.github.io/EtcPalDocs/head/structetcpal_1_1_defer_lock_tag.html',1,'etcpal']]]
 ];

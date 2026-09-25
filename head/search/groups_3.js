@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['handle_5fmanager_1784',['handle_manager',['https://etclabs.github.io/EtcPalDocs/head/group__etcpal__handle__manager.html',1,'']]],
-  ['hash_20_28hashing_20utilities_29_1785',['hash (Hashing Utilities)',['https://etclabs.github.io/EtcPalDocs/head/group__etcpal__cpp__hash.html',1,'']]]
+  ['handle_5fmanager_1841',['handle_manager',['https://etclabs.github.io/EtcPalDocs/head/group__etcpal__handle__manager.html',1,'']]],
+  ['hash_20_28hashing_20utilities_29_1842',['hash (Hashing Utilities)',['https://etclabs.github.io/EtcPalDocs/head/group__etcpal__cpp__hash.html',1,'']]]
 ];

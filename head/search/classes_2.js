@@ -1,29 +1,6 @@
 var searchData=
 [
-  ['error_998',['Error',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_error.html',1,'etcpal']]],
-  ['etcpaladdrinfo_999',['EtcPalAddrinfo',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_addrinfo.html',1,'']]],
-  ['etcpalcmsghdr_1000',['EtcPalCMsgHdr',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_c_msg_hdr.html',1,'']]],
-  ['etcpalgroupreq_1001',['EtcPalGroupReq',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_group_req.html',1,'']]],
-  ['etcpalipaddr_1002',['EtcPalIpAddr',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_ip_addr.html',1,'']]],
-  ['etcpallinger_1003',['EtcPalLinger',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_linger.html',1,'']]],
-  ['etcpallogparams_1004',['EtcPalLogParams',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_log_params.html',1,'']]],
-  ['etcpallogstrings_1005',['EtcPalLogStrings',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_log_strings.html',1,'']]],
-  ['etcpallogtimestamp_1006',['EtcPalLogTimestamp',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_log_timestamp.html',1,'']]],
-  ['etcpalmacaddr_1007',['EtcPalMacAddr',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_mac_addr.html',1,'']]],
-  ['etcpalmcastnetintid_1008',['EtcPalMcastNetintId',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_mcast_netint_id.html',1,'']]],
-  ['etcpalmreq_1009',['EtcPalMreq',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_mreq.html',1,'']]],
-  ['etcpalmsghdr_1010',['EtcPalMsgHdr',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_msg_hdr.html',1,'']]],
-  ['etcpalnetintinfo_1011',['EtcPalNetintInfo',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_netint_info.html',1,'']]],
-  ['etcpalpktinfo_1012',['EtcPalPktInfo',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_pkt_info.html',1,'']]],
-  ['etcpalpollevent_1013',['EtcPalPollEvent',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_poll_event.html',1,'']]],
-  ['etcpalrbiter_1014',['EtcPalRbIter',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_rb_iter.html',1,'']]],
-  ['etcpalrbnode_1015',['EtcPalRbNode',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_rb_node.html',1,'']]],
-  ['etcpalrbtree_1016',['EtcPalRbTree',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_rb_tree.html',1,'']]],
-  ['etcpalsockaddr_1017',['EtcPalSockAddr',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_sock_addr.html',1,'']]],
-  ['etcpalsyslogparams_1018',['EtcPalSyslogParams',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_syslog_params.html',1,'']]],
-  ['etcpalthreadparams_1019',['EtcPalThreadParams',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_thread_params.html',1,'']]],
-  ['etcpaltimer_1020',['EtcPalTimer',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_timer.html',1,'']]],
-  ['etcpaluuid_1021',['EtcPalUuid',['https://etclabs.github.io/EtcPalDocs/head/struct_etc_pal_uuid.html',1,'']]],
-  ['eventgroup_1022',['EventGroup',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_event_group.html',1,'etcpal']]],
-  ['expected_1023',['Expected',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_expected.html',1,'etcpal']]]
+  ['conststrictlockptr_1026',['ConstStrictLockPtr',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_const_strict_lock_ptr.html',1,'etcpal']]],
+  ['conststrictlockptr_3c_20t_2c_20mutex_20_3e_1027',['ConstStrictLockPtr&lt; T, Mutex &gt;',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_const_strict_lock_ptr.html',1,'']]],
+  ['constuniquelockptr_1028',['ConstUniqueLockPtr',['https://etclabs.github.io/EtcPalDocs/head/classetcpal_1_1_const_unique_lock_ptr.html',1,'etcpal']]]
 ];

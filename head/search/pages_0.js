@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['additional_20documentation_1811',['Additional Documentation',['https://etclabs.github.io/EtcPalDocs/head/additional_docs.html',1,'']]]
+  ['additional_20documentation_1869',['Additional Documentation',['https://etclabs.github.io/EtcPalDocs/head/additional_docs.html',1,'']]]
 ];
